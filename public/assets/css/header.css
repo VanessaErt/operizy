@@ -1,0 +1,392 @@
+/* Header Styles */
+.operizy-navbar {
+    background: transparent;
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    height: 79.46px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.operizy-navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.87) !important;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.operizy-header-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1700px;
+    position: relative;
+    z-index: 1030;
+    padding: 0 2rem;
+}
+
+.operizy-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex: 1;
+}
+
+.operizy-brand-img {
+    height: 46.66px;
+    width: 140px;
+    object-fit: contain;
+}
+
+/* Navigation */
+.operizy-nav-collapse {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 2;
+}
+
+.operizy-nav-list {
+    display: flex;
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.operizy-nav-item {
+    margin: 0;
+}
+
+.operizy-nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    position: relative;
+}
+
+.operizy-nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: #ff6b35;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.operizy-nav-link:hover {
+    color: #ff6b35;
+}
+
+.operizy-nav-link:hover::after {
+    width: 100%;
+}
+
+/* Estilo especial para o item Recursos */
+.operizy-mega-menu .operizy-nav-link {
+    color: #ff6b35;
+    font-weight: 600;
+}
+
+.operizy-dropdown-icon {
+    font-size: 0.8em;
+    margin-left: 4px;
+    transition: transform 0.3s ease;
+}
+
+.operizy-mega-menu.show .operizy-dropdown-icon {
+    transform: rotate(180deg);
+}
+
+/* Mega Menu */
+.operizy-mega-menu {
+    position: static !important;
+}
+
+.operizy-mega-dropdown {
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    margin-top: 15px;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(15px);
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: -1;
+}
+
+.operizy-mega-dropdown .container-fluid {
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+
+
+.operizy-mega-dropdown .col-md-3 {
+    padding: 0.5rem 2rem;
+    position: relative;
+}
+
+.operizy-mega-dropdown .col-md-3:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    height: 50%;
+    width: 1px;
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.operizy-mega-menu.show .operizy-mega-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    z-index: 1029;
+}
+
+.operizy-dropdown-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark-color);
+    padding: 0.75rem 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 0;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+    margin-bottom: 0.95rem;
+}
+
+.operizy-dropdown-title i {
+    color: #ff6b35;
+    font-size: 1.3rem;
+    background: rgba(255, 107, 53, 0.1);
+    padding: 0.4rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.operizy-dropdown-link {
+    color: var(--dark-color);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    font-size: 14px;
+    display: block;
+    margin: 0.2rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.operizy-dropdown-link:hover {
+    background: rgba(255, 107, 53, 0.1);
+    color: #ff6b35;
+    transform: translateX(5px);
+}
+
+.operizy-dropdown-link.operizy-featured {
+    color: #ff6b35;
+    font-weight: 600;
+    background: rgba(255, 107, 53, 0.05);
+    border: 1px solid rgba(255, 107, 53, 0.2);
+}
+
+.operizy-dropdown-link.operizy-featured:hover {
+    background: #ff6b35;
+    color: white;
+    transform: translateX(5px);
+}
+
+.operizy-dropdown-divider {
+    margin: 1rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Removendo os estilos da scrollbar que não são mais necessários */
+.operizy-mega-dropdown::-webkit-scrollbar,
+.operizy-mega-dropdown::-webkit-scrollbar-track,
+.operizy-mega-dropdown::-webkit-scrollbar-thumb,
+.operizy-mega-dropdown::-webkit-scrollbar-thumb:hover {
+    display: none;
+}
+
+/* Mobile Toggle */
+.operizy-mobile-toggle {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    padding: 0.375rem 0.5rem;
+    background: transparent;
+}
+
+.operizy-mobile-toggle:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+    outline: none;
+}
+
+.operizy-mobile-icon {
+    display: block;
+    width: 1.5em;
+    height: 1.5em;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.95%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Actions */
+.operizy-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.operizy-nav-divider {
+    width: 1px;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.operizy-btn-login {
+    background: transparent;
+    border: none;
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 0.5rem 1.2rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.operizy-btn-login i {
+    font-size: 1.1rem;
+}
+
+.operizy-btn-login:hover {
+    color: var(--primary-color);
+}
+
+.operizy-btn-register {
+    background: linear-gradient(45deg, #4443a7, #3d5afc);
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 14px;
+}
+
+.operizy-btn-register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(61, 90, 252, 0.3);
+}
+
+/* Scrolled State */
+.operizy-navbar.scrolled .operizy-nav-link {
+    color: white;
+}
+
+.operizy-navbar.scrolled .operizy-btn-login {
+    color: white;
+}
+
+.operizy-navbar.scrolled .operizy-btn-login:hover {
+    color: var(--primary-color);
+}
+
+.operizy-navbar.scrolled .operizy-btn-register {
+    background: linear-gradient(45deg, #4443a7, #3d5afc);
+    color: #fff;
+}
+
+.operizy-navbar.scrolled .operizy-btn-register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(61, 90, 252, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .operizy-nav-collapse {
+        display: none;
+    }
+
+    .operizy-nav-collapse.show {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(0, 0, 0, 0.95);
+        padding: 1rem;
+    }
+
+    .operizy-nav-list {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .operizy-nav-item {
+        margin: 0.5rem 0;
+    }
+
+    .operizy-nav-actions {
+        margin-top: 1rem;
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Efeito hover nos ícones */
+.operizy-dropdown-title:hover i {
+    transform: scale(1.1);
+    background: #ff6b35;
+    color: white;
+}
+
+/* Animação suave para todos os elementos */
+.operizy-mega-dropdown * {
+    transition: all 0.3s ease;
+}
+
+.operizy-header .operizy-btn-cadastro {
+    background: linear-gradient(45deg, #4443a7, #3d5afc);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.operizy-header .operizy-btn-cadastro:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(61, 90, 252, 0.3);
+}

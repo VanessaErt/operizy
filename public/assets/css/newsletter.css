@@ -1,0 +1,124 @@
+/* Estilos para a seção de newsletter */
+.newsletter-sec {
+    padding: 80px 0;
+    position: relative;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    overflow: hidden;
+    margin-bottom: 50px;
+}
+
+.newsletter-content {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.newsletter-content h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+}
+
+.newsletter-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    font-family: 'Roboto', sans-serif;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: 2px solid #e1e1e1;
+    border-radius: 30px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-family: 'Roboto', sans-serif;
+}
+
+.newsletter-input:focus {
+    border-color: #9BCF53;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(155, 207, 83, 0.1);
+}
+
+.newsletter-button {
+    padding: 15px 30px !important;
+    background: #9BCF53 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 30px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    font-family: 'Roboto', sans-serif !important;
+}
+
+.newsletter-button:hover {
+    background: #87b946 !important;
+    transform: translateY(-2px);
+}
+
+.newsletter-button svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Elementos decorativos */
+.newsletter-decoration {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: linear-gradient(45deg, #9BCF53 0%, #87b946 100%);
+    border-radius: 50%;
+    opacity: 0.1;
+    z-index: 1;
+}
+
+.decoration-1 {
+    top: -150px;
+    left: -150px;
+}
+
+.decoration-2 {
+    bottom: -150px;
+    right: -150px;
+    width: 200px;
+    height: 200px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .newsletter-sec {
+        padding: 60px 0;
+    }
+
+    .newsletter-content h2 {
+        font-size: 2rem;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-input,
+    .newsletter-button {
+        width: 100%;
+    }
+} 

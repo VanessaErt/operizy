@@ -1,0 +1,23 @@
+/* Estilo da barra de rolagem para navegadores WebKit (Chrome, Safari, etc) */
+::-webkit-scrollbar {
+    width: 6px; /* Largura fina da barra de rolagem */
+}
+
+::-webkit-scrollbar-track {
+    background: #000000; /* Fundo preto */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333333; /* Cor do "polegar" da barra de rolagem um pouco mais clara */
+    border-radius: 3px; /* Borda arredondada */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #444444; /* Cor um pouco mais clara ao passar o mouse */
+}
+
+/* Estilo da barra de rolagem para Firefox */
+* {
+    scrollbar-width: thin; /* Largura fina da barra de rolagem */
+    scrollbar-color: #333333 #000000; /* Cor do polegar e da trilha */
+} 
